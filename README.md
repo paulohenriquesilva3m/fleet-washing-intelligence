@@ -6,167 +6,143 @@ Solução de inteligência operacional para planejamento e monitoramento da lava
 
 ## 📌 Visão Geral
 
-Este projeto foi desenvolvido com o objetivo de otimizar o planejamento diário da lavagem de veículos através da integração entre Power BI, Power Automate e tratamento de dados.
+Este projeto foi desenvolvido para otimizar o planejamento diário da lavagem de veículos por meio da integração entre análise de dados, automação de processos e monitoramento operacional.
 
-A solução centraliza informações operacionais em uma única visão analítica, permitindo identificar veículos elegíveis para lavagem, priorizar atendimentos e apoiar a tomada de decisão operacional.
+A solução permite identificar veículos elegíveis para lavagem, priorizar atendimentos e acompanhar indicadores operacionais através de dashboards e fluxos automatizados.
 
 ---
 
 ## 🎯 Objetivos
 
-- Automatizar o processo de identificação de veículos elegíveis para lavagem;
+- Automatizar a identificação de veículos elegíveis para lavagem;
 - Reduzir análises manuais;
-- Melhorar a visibilidade operacional;
-- Apoiar o planejamento diário das equipes;
-- Garantir maior controle sobre os veículos pendentes.
+- Melhorar o planejamento operacional;
+- Aumentar a visibilidade sobre a operação;
+- Apoiar a tomada de decisão baseada em dados.
 
 ---
 
 ## 🛠️ Tecnologias Utilizadas
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
-
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+- Power BI
+- Power Automate
+- Power Query
+- Excel
 
 ---
 
-## 📊 Dashboard Operacional
+# 📊 Dashboard Operacional
 
-### Visão Geral
+O dashboard foi desenvolvido para apoiar o planejamento diário da lavagem de veículos, permitindo identificar rapidamente os locais com maior demanda e priorizar veículos com maior tempo desde a última lavagem.
 
-O dashboard permite monitorar diariamente o volume de veículos elegíveis para lavagem, identificar prioridades e distribuir as demandas entre os pátios.
+![Dashboard](dashboard.png)
 
-![Dashboard](images/dashboard-geral.png)
+## Principais Indicadores
 
-### Indicadores Disponíveis
+- Total de veículos monitorados
+- Total de pátios monitorados
+- Quantidade de lavagens por regional
+- Quantidade de lavagens por pátio
+- Tempo desde a última lavagem
+- Fila de priorização operacional
+- Lista de veículos elegíveis
 
-- Total de Placas
-- Total de Pátios
-- Quantidade de Lavagens por Regional
-- Quantidade de Lavagens por Pátio
-- Tempo desde a Última Lavagem
-- Fila de Priorização
-- Lista Completa dos Veículos
+## Benefícios
 
-### Benefícios
-
-✅ Maior controle operacional
+✅ Visão consolidada da operação
 
 ✅ Priorização baseada em dados
 
-✅ Visibilidade nacional da operação
+✅ Acompanhamento nacional das demandas
 
-✅ Redução de atividades manuais
+✅ Maior velocidade na tomada de decisão
 
-✅ Melhoria na tomada de decisão
+✅ Redução de controles manuais
 
 ---
 
-## 🤖 Automação com Power Automate
+# 🤖 Automação com Power Automate
 
-O processo de atualização das informações foi automatizado através de fluxos no Power Automate.
+Para garantir a atualização automática das informações, foi desenvolvido um fluxo responsável por executar consultas, consolidar dados e disponibilizar os arquivos necessários para o acompanhamento operacional.
 
-![Automacao](images/automacao-power-automate.png)
+![Automacao](automacao.png)
 
-### Fluxo Automatizado
+## Fluxo Automatizado
 
 ```text
-Recorrência
-      ↓
-Consulta Power BI
-      ↓
+Recorrência Programada
+        ↓
+Consulta dos Dados Operacionais
+        ↓
+Atualização dos Indicadores
+        ↓
 Geração dos Arquivos CSV
-      ↓
+        ↓
 Armazenamento Automático
-      ↓
+        ↓
 Atualização dos Relatórios
 ```
 
-### Funcionalidades
+## Funcionalidades
 
 - Execução automática programada
 - Atualização das bases analíticas
+- Consolidação de indicadores operacionais
 - Geração automática de arquivos CSV
-- Consolidação de indicadores
-- Armazenamento automático dos dados
+- Armazenamento centralizado dos dados
+- Redução de atividades repetitivas
 
 ---
 
-## 🔄 Fluxo da Solução
+# 🔄 Fluxo da Solução
 
 ```text
 Dados Operacionais
         ↓
-SQL
-        ↓
 Power Query
         ↓
-Modelagem dos Dados
+Tratamento dos Dados
+        ↓
+Modelagem
         ↓
 Power BI
         ↓
 Power Automate
         ↓
-Relatórios Atualizados
+Monitoramento Operacional
 ```
 
 ---
 
-## 📈 Resultados Obtidos
+# 📈 Resultados Obtidos
 
-- Padronização das regras operacionais;
-- Redução de atividades manuais;
-- Maior velocidade na identificação de veículos prioritários;
-- Melhor planejamento da operação;
-- Consolidação das informações em um único ambiente analítico.
-
----
-
-## 📁 Estrutura do Projeto
-
-```text
-fleet-washing-intelligence/
-│
-├── README.md
-├── LICENSE
-│
-├── images/
-│   ├── dashboard-geral.png
-│   └── automacao-power-automate.png
-│
-├── documentation/
-│   └── business-rules.md
-│
-├── sql/
-│   └── consultas.sql
-│
-└── powerquery/
-    └── transformacoes.m
-```
+- Centralização das informações em uma única plataforma;
+- Padronização das regras de negócio;
+- Redução do esforço operacional manual;
+- Maior confiabilidade das informações;
+- Melhor direcionamento das equipes;
+- Apoio à tomada de decisão baseada em dados.
 
 ---
 
-## 🚀 Próximas Evoluções
+# 🚀 Diferenciais da Solução
 
-- Alertas automáticos para veículos fora do prazo;
-- Monitoramento em tempo real;
-- Integração com aplicativos operacionais;
-- Modelos preditivos para volume de lavagem.
+- Integração entre Analytics e Automação;
+- Atualização automática das informações;
+- Escalabilidade para diferentes regionais;
+- Monitoramento contínuo da operação;
+- Estrutura orientada por indicadores.
 
 ---
 
-## 👨‍💻 Autor
+# 👨‍💻 Autor
 
 **Paulo Henrique da Silva**
 
 Analista de Dados | Business Intelligence | Automação | Inteligência Operacional
 
-🔗 LinkedIn: https://www.linkedin.com/in/p-henrique-silva/
+🔗 LinkedIn: <https://www.linkedin.com/in/p-henrique-silva/>
 
-⭐ Se este projeto foi útil, deixe uma estrela no repositório.
+---
+
+⭐ Se este projeto foi interessante para você, considere deixar uma estrela no repositório.
